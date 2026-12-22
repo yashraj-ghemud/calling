@@ -4,8 +4,7 @@
 
 Voice calls between two browsers. Pick a name, type a friend's name, and their phone rings.
 
-<img src=".github/readme-assets/screen.jpg" alt="Screenshot of Calling" width="49%">
-<img src=".github/readme-assets/screen2.jpg" alt="Screenshot of Calling" width="49%">
+<img src=".github/readme-assets/screen.jpg" alt="Screenshot of Calling" width="48%"> <img src=".github/readme-assets/screen2.jpg" alt="Screenshot of Calling" width="48%">
 
 - Audio goes straight from one browser to the other over WebRTC.
 - The server only introduces the two sides. It never hears the call.
