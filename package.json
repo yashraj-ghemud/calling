@@ -1,7 +1,7 @@
 {
-  "name": "signaling-server",
-  "version": "1.0.0",
-  "description": "WebSocket Signaling Server for WebRTC Voice Call",
+  "name": "calling",
+  "version": "2.0.0",
+  "description": "Browser voice calls over WebRTC, with the signalling server that connects them",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
